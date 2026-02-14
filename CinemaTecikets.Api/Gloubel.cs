@@ -1,0 +1,21 @@
+﻿global using CinemaTecikets.Api.Data;
+global using CinemaTecikets.Api.Models;
+global using CinemaTecikets.Api.DTOS.Request;
+global using CinemaTecikets.Api.DTOS.Response;
+global using CinemaTecikets.Api.Reposatory.IRepository;
+global using Microsoft.EntityFrameworkCore;
+global using System.Diagnostics;
+global using System.Linq.Expressions;
+global using System.Threading.Tasks;
+global using CinemaTecikets.Api.Serviece.IServiece;
+global using CinemaTecikets.Api.UnitOfWork;
+global using CinemaTecikets.Api.Serviece;
+global using Microsoft.AspNetCore.Mvc;
+global using Microsoft.AspNetCore.Identity;
+global using NuGet.Packaging.Signing;
+global using CinemaTecikets.Api.Utility;
+global using CinemaTecikets.Api.Utility.DbSeeder;
+global using CinemaTecikets.Api.Reposatory;
+
+global using Microsoft.AspNetCore.Identity.UI.Services;
+global using Microsoft.VisualStudio.Web.CodeGenerators.Mvc.Templates.BlazorIdentity.Pages;

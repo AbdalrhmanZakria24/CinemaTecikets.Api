@@ -1,0 +1,6 @@
+@CinemaTecikets.Api_HostAddress = http://localhost:5233
+
+GET {{CinemaTecikets.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
